@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>ScreenExplorer</title>
+</head>
+<body>
+<h1>ScreenExplorer</h1>
+<p>This add-on moves between the visible elements of an application according to their position on the screen, skipping empty areas. You can then click them. It helps with applications that are poorly accessible.</p>
+
+<h2>Tutorial: your first steps</h2>
+<p>This tutorial takes a few minutes. It uses the Windows Calculator, where nothing can go wrong. Everything then works the same way in your other applications.</p>
+
+<h3>Step 1: start exploring</h3>
+<ol>
+<li>Open the Start menu, type "calculator", then press Enter.</li>
+<li>Press NVDA+Shift+Enter.</li>
+<li>NVDA says "Screen exploration, scanning", then the number of elements found, then the element you are on.</li>
+</ol>
+
+<h3>Step 2: move around</h3>
+<ol>
+<li>Press the four arrow keys. You move from one element to its neighbour, as if you were sliding a finger over the screen. Empty areas are skipped.</li>
+<li>When there is nothing more in a direction, NVDA announces the edge: "Top", "Bottom", "Left edge" or "Right edge".</li>
+<li>To be sure you miss nothing, use Page Down: it goes through all elements one by one.</li>
+</ol>
+
+<h3>Step 3: click</h3>
+<ol>
+<li>Go to the "Five" button. To get there faster, press the letter F until you hear it.</li>
+<li>Press Space. NVDA says "Left click": the button is pressed and exploration closes.</li>
+<li>Press NVDA+Shift+Enter again: you resume where you clicked.</li>
+</ol>
+<p>For a right click, press Enter instead of Space.</p>
+
+<h3>Step 4: choose from the list</h3>
+<ol>
+<li>While exploring, press F7. All elements appear in a list.</li>
+<li>Press Tab to reach the "Filter" field, then type a few letters, for example "seven". The list only keeps what matches.</li>
+<li>Press Enter to go to the element, then Space to click it. The "Left click" and "Right click" buttons of the list click directly.</li>
+</ol>
+
+<h3>Step 5: leave the window</h3>
+<ol>
+<li>While exploring, press Control+Down Arrow. You now explore the rest of the screen: taskbar, desktop, other visible windows.</li>
+<li>Press Control+Up Arrow to return to the window.</li>
+<li>Press Escape to stop exploring.</li>
+</ol>
+
+<h3>If something goes wrong</h3>
+<ul>
+<li>The content of the window has changed: press F5 to scan again.</li>
+<li>Elements are missing: press Shift+F5 to add the text read from the image.</li>
+<li>NVDA says "Not clickable": press Space twice quickly to click anyway.</li>
+<li>You can no longer type: exploration is still active. Press Escape.</li>
+</ul>
+
+<h2>Starting and stopping</h2>
+<p>In the application you want, press NVDA+Shift+Enter (main Enter key or numpad Enter). NVDA announces the number of elements found, then the starting element.</p>
+<p>Escape, or the same shortcut, stops exploring. It also stops when you switch to another application.</p>
+<p>You can change this shortcut in the NVDA menu, Preferences, Input gestures, "ScreenExplorer" category.</p>
+
+<h2>Keys while exploring</h2>
+<ul>
+<li>Arrow keys: neighbouring element in that direction. The edge is announced when there is nothing more.</li>
+<li>Space, or NVDA+Enter: left click, then stop exploring. If the element does not seem clickable, NVDA says so; pressing twice quickly clicks anyway.</li>
+<li>Enter, or NVDA+numpad Plus: right click, then stop exploring.</li>
+<li>A letter or a digit: next element whose name starts with it. Shift+letter: previous element. Accents are ignored.</li>
+<li>F7: list of all elements, area by area (for example the sidebar, then the text), with a filter. From there, you can go to an element or click it.</li>
+<li>Control+Down Arrow: leave the window to explore the rest of the screen (taskbar, desktop, other visible windows). NVDA announces the window you enter.</li>
+<li>Control+Up Arrow: return to the starting window, where you left it.</li>
+<li>Page Down and Page Up: next or previous element, in reading order. No element is missed this way.</li>
+<li>Home and End: first and last element.</li>
+<li>F5: scan the window again.</li>
+<li>Shift+F5: add the text found by Windows text recognition.</li>
+<li>Escape: stop exploring.</li>
+</ul>
+
+<h2>Laptops without a numeric keypad</h2>
+<ul>
+<li>No numeric keypad is needed: NVDA+Shift+Enter starts exploring, Space left-clicks and Enter right-clicks.</li>
+<li>The NVDA key is Insert or, if you selected it in NVDA's Keyboard settings, Caps Lock.</li>
+<li>On many laptops, F5 and F7 also require the Fn key, and Home, End, Page Down and Page Up are obtained with Fn and an arrow key.</li>
+</ul>
+
+<h2>Exploring around the window</h2>
+<p>Exploring around does not change the active window: if you stop with Escape, you are back in the starting window. Windows that are completely covered are not offered.</p>
+
+<h2>Very poorly accessible applications</h2>
+<p>When the application provides fewer than five named elements, Windows text recognition starts automatically. The text found becomes clickable elements, or is used to name unlabeled buttons.</p>
+<p>It does not work while the screen curtain is on, and does not recognize icons without text.</p>
+
+<h2>Updates</h2>
+<p>Once a day, the add-on asks GitHub whether a newer version exists and offers to install it. Nothing is installed without your consent. To check yourself: NVDA menu, Tools, "ScreenExplorer: check for updates".</p>
+<p>If you installed the add-on from the NVDA Add-on Store, the store updates it: this check and this menu item are absent.</p>
+
+<h2>Good to know</h2>
+<ul>
+<li>While exploring, letters no longer type and arrow keys no longer move the cursor in text fields: stop exploring before editing text.</li>
+<li>When a menu is open, the arrow keys work normally in it.</li>
+</ul>
+<h2>License</h2>
+<p>Copyright (C) 2026 Exatropic. This add-on is free software, distributed under the GNU General Public License (GPL), version 2, without any warranty. The full text is in the COPYING.txt file.</p>
+</body>
+</html>

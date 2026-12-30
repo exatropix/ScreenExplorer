@@ -65,6 +65,8 @@ Ce raccourci se modifie dans le menu NVDA, Préférences, Gestes de commandes, c
 
 ## Touches pendant l'exploration
 
+Ces touches sont les mêmes sur un ordinateur portable. Quand le pavé numérique est cité, une autre touche fait la même chose.
+
 - Flèches : élément voisin dans cette direction. Le bord est annoncé quand il n'y a plus rien.
 - Espace, ou NVDA+Entrée : clic gauche, puis sortie de l'exploration. Si l'élément ne semble pas cliquable, NVDA le dit ; un double appui rapide clique quand même.
 - Entrée, ou NVDA+Plus du pavé numérique : clic droit, puis sortie de l'exploration.

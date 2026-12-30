@@ -65,6 +65,8 @@ You can change this shortcut in the NVDA menu, Preferences, Input gestures, "Scr
 
 ## Keys while exploring
 
+These keys are the same on a laptop. Where the numeric keypad is mentioned, another key does the same thing.
+
 - Arrow keys: neighbouring element in that direction. The edge is announced when there is nothing more.
 - Space, or NVDA+Enter: left click, then stop exploring. If the element does not seem clickable, NVDA says so; pressing twice quickly clicks anyway.
 - Enter, or NVDA+numpad Plus: right click, then stop exploring.

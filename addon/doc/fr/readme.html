@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Explorateur d'écran</title>
+</head>
+<body>
+<h1>Explorateur d'écran</h1>
+<p>Cette extension parcourt les éléments visibles d'une application selon leur position à l'écran, en sautant les zones vides.</p>
+
+<h2>Tutoriel : vos premiers pas</h2>
+<p>Ce tutoriel dure quelques minutes. Il se fait avec la Calculatrice de Windows, où l'on ne risque rien. Ensuite, tout fonctionne de la même façon dans vos autres applications.</p>
+
+<h3>Étape 1 : commencer l'exploration</h3>
+<ol>
+<li>Ouvrez le menu Démarrer, tapez « calculatrice », puis appuyez sur Entrée.</li>
+<li>Appuyez sur NVDA+Maj+Entrée.</li>
+<li>NVDA dit « Exploration de l'écran, analyse », puis le nombre d'éléments trouvés, puis l'élément où vous êtes.</li>
+</ol>
+
+<h3>Étape 2 : se déplacer</h3>
+<ol>
+<li>Appuyez sur les quatre flèches. Vous passez d'un élément à son voisin, comme si vous promeniez un doigt sur l'écran. Les espaces vides sont sautés.</li>
+<li>Quand il n'y a plus rien dans une direction, NVDA annonce le bord : « Haut », « Bas », « Bord gauche » ou « Bord droit ».</li>
+<li>Pour ne rien manquer, utilisez Page suivante : tous les éléments défilent un par un.</li>
+</ol>
+
+<h3>Étape 3 : cliquer</h3>
+<ol>
+<li>Allez sur le bouton « Cinq ». Pour aller plus vite, tapez la lettre C jusqu'à l'entendre.</li>
+<li>Appuyez sur Espace. NVDA dit « Clic » : le bouton est pressé et l'exploration se ferme.</li>
+<li>Appuyez à nouveau sur NVDA+Maj+Entrée : vous reprenez là où vous aviez cliqué.</li>
+</ol>
+<p>Pour un clic droit, appuyez sur Entrée à la place d'Espace.</p>
+
+<h3>Étape 4 : choisir dans la liste</h3>
+<ol>
+<li>Pendant l'exploration, appuyez sur F7. Tous les éléments apparaissent dans une liste.</li>
+<li>Appuyez sur Tab pour aller au champ « Filtrer », puis tapez quelques lettres, par exemple « sept ». La liste ne garde que ce qui correspond.</li>
+<li>Appuyez sur Entrée pour aller à l'élément, puis sur Espace pour cliquer. Les boutons « Clic gauche » et « Clic droit » de la liste cliquent directement.</li>
+</ol>
+
+<h3>Étape 5 : sortir de la fenêtre</h3>
+<ol>
+<li>Pendant l'exploration, appuyez sur Contrôle+flèche bas. Vous explorez alors le reste de l'écran : barre des tâches, bureau, autres fenêtres visibles.</li>
+<li>Appuyez sur Contrôle+flèche haut pour revenir dans la fenêtre.</li>
+<li>Appuyez sur Échap pour quitter l'exploration.</li>
+</ol>
+
+<h3>Si quelque chose ne va pas</h3>
+<ul>
+<li>Le contenu de la fenêtre a changé : appuyez sur F5 pour analyser à nouveau.</li>
+<li>Il manque des éléments : appuyez sur Maj+F5 pour ajouter les textes lus à l'image.</li>
+<li>NVDA dit « Non cliquable » : appuyez deux fois rapidement sur Espace pour cliquer quand même.</li>
+<li>Vous ne pouvez plus écrire : l'exploration est encore active. Appuyez sur Échap.</li>
+</ul>
+
+<h2>Activer et quitter</h2>
+<p>Dans l'application voulue, appuyez sur NVDA+Maj+Entrée (touche Entrée principale ou du pavé numérique). NVDA annonce le nombre d'éléments trouvés, puis l'élément de départ.</p>
+<p>Échap, ou le même raccourci, quitte l'exploration. Elle s'arrête aussi quand vous passez à une autre application.</p>
+<p>Ce raccourci se modifie dans le menu NVDA, Préférences, Gestes de commandes, catégorie « Explorateur d'écran ».</p>
+
+<h2>Touches pendant l'exploration</h2>
+<ul>
+<li>Flèches : élément voisin dans cette direction. Le bord est annoncé quand il n'y a plus rien.</li>
+<li>Espace, ou NVDA+Entrée : clic gauche, puis sortie de l'exploration. Si l'élément ne semble pas cliquable, NVDA le dit ; un double appui rapide clique quand même.</li>
+<li>Entrée, ou NVDA+Plus du pavé numérique : clic droit, puis sortie de l'exploration.</li>
+<li>Une lettre ou un chiffre : élément suivant dont le nom commence ainsi. Maj+lettre : élément précédent. Les accents ne comptent pas.</li>
+<li>F7 : liste de tous les éléments, zone par zone (par exemple la barre latérale, puis le texte), avec un filtre. De là, vous pouvez aller à un élément ou cliquer dessus.</li>
+<li>Contrôle+flèche bas : quitter la fenêtre pour explorer le reste de l'écran (barre des tâches, bureau, autres fenêtres visibles). NVDA annonce la fenêtre où vous arrivez.</li>
+<li>Contrôle+flèche haut : revenir dans la fenêtre de départ, à l'endroit où vous l'aviez quittée.</li>
+<li>Page suivante et Page précédente : élément suivant ou précédent, dans l'ordre de lecture. Aucun élément n'est oublié ainsi.</li>
+<li>Début et Fin : premier et dernier élément.</li>
+<li>F5 : analyser à nouveau la fenêtre.</li>
+<li>Maj+F5 : ajouter les textes lus par la reconnaissance de texte de Windows.</li>
+<li>Échap : quitter.</li>
+</ul>
+
+<h2>Ordinateurs portables sans pavé numérique</h2>
+<ul>
+<li>Aucun pavé numérique n'est nécessaire : NVDA+Maj+Entrée active l'exploration, Espace fait le clic gauche et Entrée le clic droit.</li>
+<li>La touche NVDA est Inser ou, si vous l'avez cochée dans les paramètres Clavier de NVDA, Verr Maj.</li>
+<li>Sur beaucoup de portables, les touches F5 et F7 demandent d'appuyer aussi sur Fn, et Début, Fin, Page suivante et Page précédente s'obtiennent avec Fn et une flèche.</li>
+</ul>
+
+<h2>Explorer autour de la fenêtre</h2>
+<p>Explorer autour ne change pas la fenêtre active : si vous quittez avec Échap, vous êtes de retour dans la fenêtre de départ. Les fenêtres entièrement recouvertes ne sont pas proposées.</p>
+
+<h2>Applications très peu accessibles</h2>
+<p>Quand l'application fournit moins de cinq éléments nommés, la reconnaissance de texte de Windows est lancée automatiquement. Les textes trouvés deviennent des éléments cliquables, ou servent de nom aux boutons sans étiquette.</p>
+<p>Elle ne fonctionne pas quand le rideau d'écran est actif, et ne reconnaît pas les icônes sans texte.</p>
+
+<h2>Mises à jour</h2>
+<p>Une fois par jour, l'extension demande à GitHub s'il existe une version plus récente et vous propose de l'installer. Rien n'est installé sans votre accord. Pour vérifier vous-même : menu NVDA, Outils, « Explorateur d'écran : rechercher une mise à jour ».</p>
+
+<p>Si vous avez installé l'extension depuis l'Add-on Store de NVDA, c'est lui qui la met à jour : cette vérification et cet élément de menu sont absents.</p>
+
+<h2>À savoir</h2>
+<ul>
+<li>Pendant l'exploration, les lettres n'écrivent plus et les flèches ne déplacent plus le curseur dans les champs de texte : quittez-la avant de modifier un texte.</li>
+<li>Quand un menu est ouvert, les flèches y fonctionnent normalement.</li>
+</ul>
+<h2>Licence</h2>
+<p>Copyright (C) 2026 Exatropic. Cette extension est un logiciel libre, distribué sous la licence publique générale GNU (GPL), version 2, sans aucune garantie. Le texte complet se trouve dans le fichier COPYING.txt.</p>
+</body>
+</html>

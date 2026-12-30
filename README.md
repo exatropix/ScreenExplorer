@@ -1,73 +1,116 @@
-# ScreenExplorer (Explorateur d'écran), pour NVDA
+# ScreenExplorer, an add-on for NVDA
 
-Une extension NVDA pour parcourir avec les flèches les éléments visibles d'une application, même peu accessible, et cliquer dessus. Les zones vides sont sautées.
+This add-on moves between the visible elements of an application according to their position on the screen, skipping empty areas. You can then click them. It helps with applications that are poorly accessible.
 
-Par Exatropic.
+By Exatropic.
 
-## Télécharger
+[Lire cette page en français](README.fr.md)
 
-[Télécharger l'extension : screenExplorer.nvda-addon](https://github.com/exatropix/ScreenExplorer/releases/latest/download/screenExplorer.nvda-addon)
+## Download
 
-Il faut NVDA 2026.1 ou plus récent. Ouvrez le fichier téléchargé, acceptez l'installation, puis le redémarrage de NVDA.
+[Download the add-on: screenExplorer.nvda-addon](https://github.com/exatropix/ScreenExplorer/releases/latest/download/screenExplorer.nvda-addon)
 
-## Utilisation
+NVDA 2026.1 or later is required. Open the downloaded file, accept the installation, then let NVDA restart.
 
-1. Dans l'application voulue, appuyez sur NVDA+Maj+Entrée. NVDA annonce le nombre d'éléments trouvés, puis l'élément de départ.
-2. Déplacez-vous avec les flèches.
-3. Appuyez sur Espace pour cliquer, ou sur Entrée pour un clic droit. L'exploration se ferme et l'application retrouve ses touches.
+## Tutorial: your first steps
 
-Si vous relancez l'exploration dans la même fenêtre, elle reprend à l'endroit du dernier clic.
+This tutorial takes a few minutes. It uses the Windows Calculator, where nothing can go wrong. Everything then works the same way in your other applications.
 
-## Touches pendant l'exploration
+### Step 1: start exploring
 
-- Flèches : élément voisin dans cette direction.
-- Espace, ou NVDA+Entrée : clic gauche, puis sortie de l'exploration. Si l'élément ne semble pas cliquable, NVDA le dit ; un double appui rapide clique quand même.
-- Entrée, ou NVDA+Plus du pavé numérique : clic droit, puis sortie de l'exploration.
-- Une lettre ou un chiffre : élément suivant dont le nom commence ainsi. Maj+lettre : élément précédent. Les accents ne comptent pas.
-- F7 : liste de tous les éléments, avec un filtre. De là, vous pouvez aller à un élément ou cliquer dessus.
-- Contrôle+flèche bas : quitter la fenêtre pour explorer le reste de l'écran (barre des tâches, bureau, autres fenêtres visibles). NVDA annonce la fenêtre où vous arrivez.
-- Contrôle+flèche haut : revenir dans la fenêtre de départ, à l'endroit où vous l'aviez quittée.
-- Page suivante et Page précédente : élément suivant ou précédent, dans l'ordre de lecture.
-- Début et Fin : premier et dernier élément.
-- F5 : analyser à nouveau la fenêtre.
-- Maj+F5 : ajouter les textes lus par la reconnaissance de texte de Windows.
-- Échap : quitter.
+1. Open the Start menu, type "calculator", then press Enter.
+2. Press NVDA+Shift+Enter.
+3. NVDA says "Screen exploration, scanning", then the number of elements found, then the element you are on.
 
-Les deux touches Entrée conviennent, la principale et celle du pavé numérique.
+### Step 2: move around
 
-## Ordinateurs portables sans pavé numérique
+1. Press the four arrow keys. You move from one element to its neighbour, as if you were sliding a finger over the screen. Empty areas are skipped.
+2. When there is nothing more in a direction, NVDA announces the edge: "Top", "Bottom", "Left edge" or "Right edge".
+3. To be sure you miss nothing, use Page Down: it goes through all elements one by one.
 
-- Aucun pavé numérique n'est nécessaire : NVDA+Maj+Entrée active l'exploration, Espace fait le clic gauche et Entrée le clic droit.
-- La touche NVDA est Inser ou, si vous l'avez cochée dans les paramètres Clavier de NVDA, Verr Maj.
-- Sur beaucoup de portables, les touches F5 et F7 demandent d'appuyer aussi sur Fn, et Début, Fin, Page suivante et Page précédente s'obtiennent avec Fn et une flèche.
+### Step 3: click
 
-## Explorer autour de la fenêtre
+1. Go to the "Five" button. To get there faster, press the letter F until you hear it.
+2. Press Space. NVDA says "Left click": the button is pressed and exploration closes.
+3. Press NVDA+Shift+Enter again: you resume where you clicked.
 
-Explorer autour ne change pas la fenêtre active : si vous quittez avec Échap, vous êtes de retour dans la fenêtre de départ. Les fenêtres entièrement recouvertes ne sont pas proposées.
+For a right click, press Enter instead of Space.
 
-## Applications très peu accessibles
+### Step 4: choose from the list
 
-Quand l'application fournit moins de cinq éléments nommés, la reconnaissance de texte de Windows se lance automatiquement. Les textes trouvés deviennent cliquables, ou servent de nom aux boutons sans étiquette.
+1. While exploring, press F7. All elements appear in a list.
+2. Press Tab to reach the "Filter" field, then type a few letters, for example "seven". The list only keeps what matches.
+3. Press Enter to go to the element, then Space to click it. The "Left click" and "Right click" buttons of the list click directly.
 
-## Mises à jour
+### Step 5: leave the window
 
-Une fois par jour, l'extension demande à GitHub s'il existe une version plus récente et vous propose de l'installer. Rien n'est installé sans votre accord. Pour vérifier vous-même : menu NVDA, Outils, « Explorateur d'écran : rechercher une mise à jour ».
+1. While exploring, press Control+Down Arrow. You now explore the rest of the screen: taskbar, desktop, other visible windows.
+2. Press Control+Up Arrow to return to the window.
+3. Press Escape to stop exploring.
 
-## Ancien nom
+### If something goes wrong
 
-Jusqu'à la version 1.1.0, l'extension s'appelait « Explorateur d'écran aux flèches » (ecranFleches). ScreenExplorer la remplace et la retire automatiquement à l'installation.
+- The content of the window has changed: press F5 to scan again.
+- Elements are missing: press Shift+F5 to add the text read from the image.
+- NVDA says "Not clickable": press Space twice quickly to click anyway.
+- You can no longer type: exploration is still active. Press Escape.
 
-## Limites
+## Starting and stopping
 
-- La reconnaissance de texte ne fonctionne pas quand le rideau d'écran est actif, et ne reconnaît pas les icônes sans texte.
-- Pendant l'exploration, les flèches et les lettres n'agissent plus sur l'application et ne déplacent pas le curseur dans les champs de texte.
-- Quand un menu est ouvert, les flèches y fonctionnent normalement.
+In the application you want, press NVDA+Shift+Enter (main Enter key or numpad Enter). NVDA announces the number of elements found, then the starting element.
 
-## English
+Escape, or the same shortcut, stops exploring. It also stops when you switch to another application.
 
-ScreenExplorer is an NVDA add-on that lets you move between the visible elements of any application with the arrow keys, even when it is poorly accessible, and click them. NVDA 2026.1 or later is required. The interface is in French for now.
+You can change this shortcut in the NVDA menu, Preferences, Input gestures, "ScreenExplorer" category.
 
-NVDA+Shift+Enter starts exploring. Arrow keys move, Space left-clicks, Enter right-clicks, a letter jumps to the next element starting with it, F7 lists all elements, Control+Down Arrow explores the rest of the screen, Control+Up Arrow returns to the window, and Escape quits.
-## Code source
+## Keys while exploring
 
-L'extension est écrite en Python. Son code est dans le fichier `.nvda-addon`, qui est une archive zip.
+- Arrow keys: neighbouring element in that direction. The edge is announced when there is nothing more.
+- Space, or NVDA+Enter: left click, then stop exploring. If the element does not seem clickable, NVDA says so; pressing twice quickly clicks anyway.
+- Enter, or NVDA+numpad Plus: right click, then stop exploring.
+- A letter or a digit: next element whose name starts with it. Shift+letter: previous element. Accents are ignored.
+- F7: list of all elements, area by area (for example the sidebar, then the text), with a filter. From there, you can go to an element or click it.
+- Control+Down Arrow: leave the window to explore the rest of the screen (taskbar, desktop, other visible windows). NVDA announces the window you enter.
+- Control+Up Arrow: return to the starting window, where you left it.
+- Page Down and Page Up: next or previous element, in reading order. No element is missed this way.
+- Home and End: first and last element.
+- F5: scan the window again.
+- Shift+F5: add the text found by Windows text recognition.
+- Escape: stop exploring.
+
+## Laptops without a numeric keypad
+
+- No numeric keypad is needed: NVDA+Shift+Enter starts exploring, Space left-clicks and Enter right-clicks.
+- The NVDA key is Insert or, if you selected it in NVDA's Keyboard settings, Caps Lock.
+- On many laptops, F5 and F7 also require the Fn key, and Home, End, Page Down and Page Up are obtained with Fn and an arrow key.
+
+## Exploring around the window
+
+Exploring around does not change the active window: if you stop with Escape, you are back in the starting window. Windows that are completely covered are not offered.
+
+## Very poorly accessible applications
+
+When the application provides fewer than five named elements, Windows text recognition starts automatically. The text found becomes clickable elements, or is used to name unlabeled buttons.
+
+It does not work while the screen curtain is on, and does not recognize icons without text.
+
+## Updates
+
+Once a day, the add-on asks GitHub whether a newer version exists and offers to install it. Nothing is installed without your consent. To check yourself: NVDA menu, Tools, "ScreenExplorer: check for updates".
+
+If you installed the add-on from the NVDA Add-on Store, the store updates it: this check and this menu item are absent.
+
+## Good to know
+
+- While exploring, letters no longer type and arrow keys no longer move the cursor in text fields: stop exploring before editing text.
+- When a menu is open, the arrow keys work normally in it.
+
+## License
+
+Copyright (C) 2026 Exatropic. This add-on is free software, distributed under the GNU General Public License (GPL), version 2, without any warranty. The full text is in the COPYING.txt file.
+
+## Source code
+
+The source code is in the `addon` folder. `python build.py` compiles the translations and creates the `.nvda-addon` file.
+
+To translate the add-on, copy `addon/locale/fr` and `addon/doc/fr` under your language code and translate `nvda.po`, `manifest.ini` and `readme.html`.

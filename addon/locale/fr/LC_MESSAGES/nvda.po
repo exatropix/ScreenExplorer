@@ -1,0 +1,163 @@
+# French translation of ScreenExplorer.
+# Copyright (C) 2026 Exatropic
+# This file is distributed under the same license as the ScreenExplorer add-on.
+msgid ""
+msgstr ""
+"Project-Id-Version: ScreenExplorer 1.3.1\n"
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+msgid "{count} element"
+msgid_plural "{count} elements"
+msgstr[0] "{count} élément"
+msgstr[1] "{count} éléments"
+
+msgid "ScreenExplorer"
+msgstr "Explorateur d'écran"
+
+msgid "Taskbar"
+msgstr "Barre des tâches"
+
+msgid "Secondary taskbar"
+msgstr "Barre des tâches secondaire"
+
+msgid "Desktop"
+msgstr "Bureau"
+
+msgid "Untitled window"
+msgstr "Fenêtre sans titre"
+
+msgid "Turns screen exploration with the arrow keys on or off"
+msgstr "Active ou désactive l'exploration de l'écran avec les flèches"
+
+msgid "Screen exploration, scanning"
+msgstr "Exploration de l'écran, analyse"
+
+msgid "Exploration off"
+msgstr "Exploration désactivée"
+
+msgid "Exploration off, back in {window}"
+msgstr "Exploration désactivée, retour dans {window}"
+
+msgid "Scanning"
+msgstr "Analyse"
+
+msgid "Recognizing text"
+msgstr "Reconnaissance du texte"
+
+msgid "Already outside the window"
+msgstr "Déjà hors de la fenêtre"
+
+msgid "Rest of the screen, scanning"
+msgstr "Reste de l'écran, analyse"
+
+msgid "Already in the window"
+msgstr "Déjà dans la fenêtre"
+
+msgid "Back in {window}"
+msgstr "Retour dans {window}"
+
+msgid "Window not found"
+msgstr "Fenêtre introuvable"
+
+msgid "Screen curtain is on, text recognition is not possible"
+msgstr "Rideau d'écran actif, reconnaissance de texte impossible"
+
+msgid "Nothing else is visible on the screen, press control+up arrow to go back"
+msgstr "Rien d'autre n'est visible à l'écran, contrôle+flèche haut pour revenir"
+
+msgid "No elements found"
+msgstr "Aucun élément trouvé"
+
+msgid "Scan in progress"
+msgstr "Analyse en cours"
+
+msgid "No elements, press F5 to scan again"
+msgstr "Aucun élément, F5 pour analyser à nouveau"
+
+msgid "Unreadable element"
+msgstr "Élément illisible"
+
+msgid "unlabeled"
+msgstr "sans étiquette"
+
+msgid "Left edge"
+msgstr "Bord gauche"
+
+msgid "Right edge"
+msgstr "Bord droit"
+
+msgid "Top"
+msgstr "Haut"
+
+msgid "Bottom"
+msgstr "Bas"
+
+msgid "First element"
+msgstr "Premier élément"
+
+msgid "Last element"
+msgstr "Dernier élément"
+
+msgid "No element starts with {character}"
+msgstr "Aucun élément ne commence par {character}"
+
+msgid "{name}: element list"
+msgstr "{name} : liste des éléments"
+
+msgid "Window not found, exploration off"
+msgstr "Fenêtre introuvable, exploration désactivée"
+
+msgid "Left click"
+msgstr "Clic"
+
+msgid "Right click"
+msgstr "Clic droit"
+
+msgid "Not clickable. Press twice to click anyway"
+msgstr "Non cliquable. Appuyez deux fois pour cliquer quand même"
+
+msgid "Element is gone, scanning"
+msgstr "Élément disparu, analyse"
+
+msgid "Element is covered by another window"
+msgstr "Élément masqué par une autre fenêtre"
+
+msgid "&Elements:"
+msgstr "É&léments :"
+
+msgid "&Filter:"
+msgstr "&Filtrer :"
+
+msgid "&Go to element"
+msgstr "&Aller à l'élément"
+
+msgid "&Left click"
+msgstr "Clic &gauche"
+
+msgid "&Right click"
+msgstr "Clic &droit"
+
+msgid "Close"
+msgstr "Fermer"
+
+msgid "{name}: check for updates..."
+msgstr "{name} : rechercher une mise à jour..."
+
+msgid "Checking for updates failed. Check your Internet connection."
+msgstr "La recherche de mise à jour a échoué. Vérifiez votre connexion à Internet."
+
+msgid "You already have the latest version ({version})."
+msgstr "Vous avez déjà la dernière version ({version})."
+
+msgid "Version {new} is available. You have version {current}.\nDo you want to download and install it?"
+msgstr "La version {new} est disponible. Vous avez la version {current}.\nVoulez-vous la télécharger et l'installer ?"
+
+msgid "Downloading the update failed. Nothing was installed."
+msgstr "Le téléchargement de la mise à jour a échoué. Rien n'a été installé."
+
+msgid "NVDA could not open the update. Install it from the Add-on Store, using the button to install from an external source. The file is here:\n{path}"
+msgstr "NVDA n'a pas pu ouvrir la mise à jour. Installez-la depuis l'Add-on Store, avec le bouton d'installation depuis une source externe. Le fichier est ici :\n{path}"
